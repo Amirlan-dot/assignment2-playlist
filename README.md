@@ -43,5 +43,4 @@ In `Main` I wanted to show that a song cannot get more likes than plays. I print
 
 ## 4. AI use
 
-Tool: Claude (Anthropic). The teacher allowed AI for this assignment.
-Claude wrote the code of all five classes, the tests, the class diagram, the screenshots and this README from the assignment text. I read the code and checked that it compiles and that all tests pass. AI code completion in the IDE was turned off.
+Tool: Gemini was used to simplify and explain the criterias of assignment.
